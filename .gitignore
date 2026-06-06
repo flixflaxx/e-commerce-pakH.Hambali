@@ -1,0 +1,9 @@
+/vendor/
+/node_modules/
+.env
+*.log
+.DS_Store
+Thumbs.db
+/assets/images/products/*
+!/assets/images/products/.gitkeep
+/config/app.php
